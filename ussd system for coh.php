@@ -41,6 +41,6 @@ if ($text == ""){
     $response = "CON PLEASE ENTER YOUR ACCOUNT NUMBER";
 }
 //echo the response to the API. The response depends on the statement that is fulfilled in each instance
-header('Contenr-type; text/plain');
+header('Content-type; text/plain');
 echo $response;
 ?>
